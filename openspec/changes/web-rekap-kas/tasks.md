@@ -36,7 +36,7 @@
 
 ## 7. Verifikasi integrasi
 
-- [ ] 7.1 Setelah endpoint `doGet` asli tersedia, arahkan `APPS_SCRIPT_URL` ke sana dan pastikan total pemasukan, pengeluaran, dan saldo cocok dengan isi spreadsheet untuk satu bulan sampel
+- [x] 7.1 Setelah endpoint `doGet` asli tersedia, arahkan `APPS_SCRIPT_URL` ke sana dan pastikan total pemasukan, pengeluaran, dan saldo cocok dengan isi spreadsheet untuk satu bulan sampel
 - [ ] 7.2 Periksa tampilan di layar ponsel dan desktop; pastikan tabel tidak terpotong dan navigasi bulan berfungsi
 
 ## Workflow follow-up

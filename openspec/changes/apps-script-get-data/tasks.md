@@ -7,8 +7,8 @@
 
 ## 2. Verifikasi
 
-- [ ] 2.1 Deploy web app dan `curl` URL `/exec`; pastikan JSON memuat `generated_at`, `anggota`, `transaksi`, `nominal` berupa angka, dan tidak ada `nomor_hp`
-- [ ] 2.2 Set `APPS_SCRIPT_URL` lalu jalankan `npm run dev`; pastikan halaman rekap menampilkan data dari spreadsheet, bukan mock
+- [x] 2.1 Deploy web app dan `curl` URL `/exec`; pastikan JSON memuat `generated_at`, `anggota`, `transaksi`, `nominal` berupa angka, dan tidak ada `nomor_hp`
+- [x] 2.2 Set `APPS_SCRIPT_URL` lalu jalankan `npm run dev`; pastikan halaman rekap menampilkan data dari spreadsheet, bukan mock
 
 ## Workflow follow-up
 
