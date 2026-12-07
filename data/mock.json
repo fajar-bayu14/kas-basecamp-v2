@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-07T10:00:00Z",
+  "anggota": [
+    {
+      "id_anggota": "AGT-001",
+      "nama": "Budi Santoso",
+      "status": "AKTIF",
+      "tanggal_gabung": "2025-01-15",
+      "catatan": null
+    },
+    {
+      "id_anggota": "AGT-002",
+      "nama": "Sari Wulandari",
+      "status": "AKTIF",
+      "tanggal_gabung": "2025-03-02",
+      "catatan": null
+    },
+    {
+      "id_anggota": "AGT-003",
+      "nama": "Joko Prasetyo",
+      "status": "NONAKTIF",
+      "tanggal_gabung": "2024-08-20",
+      "catatan": null
+    }
+  ],
+  "transaksi": [
+    {
+      "id_transaksi": "TRX-20260101-001",
+      "tanggal": "2026-01-01",
+      "jenis": "MASUK",
+      "nominal": 500000,
+      "id_anggota": null,
+      "kategori": "SALDO_AWAL",
+      "keterangan": "Saldo awal kas",
+      "periode": null,
+      "status": "AKTIF"
+    },
+    {
+      "id_transaksi": "TRX-20261105-001",
+      "tanggal": "2026-11-05",
+      "jenis": "MASUK",
+      "nominal": 50000,
+      "id_anggota": "AGT-001",
+      "kategori": "KAS_BULANAN",
+      "keterangan": "Iuran November",
+      "periode": "2026-11",
+      "status": "AKTIF"
+    },
+    {
+      "id_transaksi": "TRX-20261205-001",
+      "tanggal": "2026-12-05",
+      "jenis": "MASUK",
+      "nominal": 50000,
+      "id_anggota": "AGT-002",
+      "kategori": "KAS_BULANAN",
+      "keterangan": "Iuran November dibayar Desember",
+      "periode": "2026-11",
+      "status": "AKTIF"
+    },
+    {
+      "id_transaksi": "TRX-20261210-001",
+      "tanggal": "2026-12-10",
+      "jenis": "MASUK",
+      "nominal": 50000,
+      "id_anggota": "AGT-001",
+      "kategori": "KAS_BULANAN",
+      "keterangan": "Iuran Desember",
+      "periode": "2026-12",
+      "status": "AKTIF"
+    },
+    {
+      "id_transaksi": "TRX-20261210-002",
+      "tanggal": "2026-12-10",
+      "jenis": "KELUAR",
+      "nominal": 150000,
+      "id_anggota": null,
+      "kategori": "PENGELUARAN",
+      "keterangan": "Beli ATK dan konsumsi rapat",
+      "periode": null,
+      "status": "AKTIF"
+    },
+    {
+      "id_transaksi": "TRX-20261215-001",
+      "tanggal": "2026-12-15",
+      "jenis": "KELUAR",
+      "nominal": 100000,
+      "id_anggota": null,
+      "kategori": "PENGELUARAN",
+      "keterangan": "Salah input, dibatalkan",
+      "periode": null,
+      "status": "BATAL"
+    },
+    {
+      "id_transaksi": "TRX-20261220-001",
+      "tanggal": "2026-12-20",
+      "jenis": "MASUK",
+      "nominal": 75000,
+      "id_anggota": "AGT-002",
+      "kategori": "SETORAN_ANGGOTA",
+      "keterangan": "Setoran sukarela",
+      "periode": null,
+      "status": "AKTIF"
+    }
+  ]
+}

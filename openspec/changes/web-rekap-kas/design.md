@@ -35,7 +35,7 @@ Server Component (atau Route Handler) mengambil JSON dari Apps Script, lalu hala
 
 - **Kenapa bukan client-side fetch**: endpoint tidak terekspos ke browser, tidak ada urusan CORS, dan agregasi rekap tidak membebani perangkat pengunjung.
 - **Kenapa bukan static export**: rekap harus ikut berubah tanpa rebuild; static export butuh redeploy tiap ada transaksi baru.
-- Alternatif `fetch` dengan `next: { revalidate: 60 }` dipilih agar beban ke Apps Script kecil dan data tetap cukup segar.
+- Data di-cache dengan `use cache` + `cacheLife('minutes')` (revalidate 1 menit) agar beban ke Apps Script kecil dan data tetap cukup segar. Bulan berjalan juga dibaca di scope `use cache` agar tidak memicu error prerender `new Date()`.
 
 ### 2. Kontrak JSON dari `doGet`
 
@@ -115,7 +115,7 @@ Tailwind CSS bawaan Next.js, tanpa library UI tambahan. Tabel sederhana, respons
 
 ## Risks / Trade-offs
 
-- **Data bisa tertinggal hingga 60 detik** → `revalidate: 60`; turunkan bila perlu, dengan konsekuensi beban Apps Script naik.
+- **Data bisa tertinggal hingga 60 detik** → `cacheLife('minutes')`; turunkan bila perlu, dengan konsekuensi beban Apps Script naik.
 - **Apps Script lambat / cold start** → cache ISR menutupi; fetch diberi batas waktu dan halaman error bila lewat.
 - **Sheet diedit manual sehingga data tidak valid** → validasi respons; bila gagal, tampilkan error, jangan tampilkan angka.
 - **Endpoint publik bocor `nomor_hp`** → `doGet` wajib tidak mengirimnya; web tetap memetakan field yang diizinkan sebagai lapisan kedua.
